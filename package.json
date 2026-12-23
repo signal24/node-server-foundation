@@ -1,6 +1,6 @@
 {
   "name": "@signal24/node-server-foundation",
-  "version": "0.8.8",
+  "version": "0.9.0",
   "description": "Base HTTP/WebSocket + MySQL & Mongo support for Node.js server applications",
   "main": "src/index.js",
   "scripts": {
@@ -9,19 +9,19 @@
   "author": "Sean Ferguson <hello@sgnl24.com>",
   "license": "MIT",
   "dependencies": {
-    "@sentry/node": "^6.17.6",
-    "@sentry/tracing": "^6.17.6",
+    "@sentry/node": "^6.19.7",
+    "@sentry/tracing": "^6.19.7",
     "commander": "^6.2.1",
-    "dotenv": "^8.2.0",
+    "dotenv": "^8.6.0",
     "fast-jwt": "^0.5.1",
-    "fastify": "^3.9.2",
-    "fastify-error": "^0.3.0",
-    "fastify-formbody": "^5.0.0",
+    "fastify": "^3.29.5",
+    "fastify-error": "^0.3.1",
+    "fastify-formbody": "^5.3.0",
     "fastify-multipart": "^2.0.3",
     "fastify-static": "^3.4.0",
-    "mysql2": "^2.2.5",
-    "pino-pretty": "^4.3.0",
+    "mysql2": "^2.3.3",
+    "pino-pretty": "^4.8.0",
     "uuid": "^8.3.2",
-    "ws": "^7.4.2"
+    "ws": "^7.5.9"
   }
 }
